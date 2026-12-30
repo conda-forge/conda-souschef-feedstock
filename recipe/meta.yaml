@@ -1,5 +1,5 @@
 {% set name = "conda-souschef" %}
-{% set version = "3.0.1" %}
+{% set version = "3.0.2" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/conda_souschef-{{ version }}.tar.gz
-  sha256: 0df9fa12d826ab349e8006e498c6067b3a5161cf5b860baf08601829cb1b200b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/conda_souschef-{{ version }}.tar.gz
+  sha256: fde5dde67f193e649ac5786de667fcbd5a8d29dbfdac8240c3b932dc1b9f7f8d
 
 build:
   number: 0
